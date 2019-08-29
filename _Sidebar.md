@@ -1,6 +1,4 @@
-*Home*
-
-- [Home](Home)
+- [Welcome](Home)
 
 *Release Note*
 
