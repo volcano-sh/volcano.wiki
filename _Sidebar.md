@@ -1,3 +1,3 @@
 *Release Note*
 
-- [1.3 Release Notes Draft](Release-Note-1.3-Draft)
+- [0.2 Release Notes Draft](Release-Note-0.2-Draft)
