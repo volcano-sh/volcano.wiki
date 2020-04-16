@@ -1,3 +1,3 @@
 - [Welcome](Home)
 
-- [FAQ](Home)
+- [FAQ](FAQ)
